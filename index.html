@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAW1ST — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bungee&family=Permanent+Marker&family=Kanit:ital,wght@0,700;0,800;0,900;1,800&family=Trirong:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header">
+    <nav class="nav-inner">
+      <a href="#" class="logo"><img src="slide/5.gif" alt="" class="logo-icon">RAW1ST</a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link-icon"><img src="icon/gallery.gif" alt="" class="nav-icon">ผลงาน</a></li>
+        <li><a href="#contact" class="nav-link-icon"><img src="icon/contact.gif" alt="" class="nav-icon">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-slideshow" id="heroSlideshow">
+          <div class="hero-slide-frame">
+            <img src="" alt="" id="heroSlideImg" class="hero-slide-img" draggable="false">
+            <span class="hero-slide-sticker">RAW1ST</span>
+            <span class="hero-slide-counter" id="heroSlideCounter">01/05</span>
+          </div>
+        </div>
+        <div class="hero-text">
+          <p class="hero-eyebrow"><span class="eyebrow-brand">RAW1ST</span> Design Studio.</p>
+          <h1 class="hero-title">
+            <span class="title-line title-line--1">สะท้อนภาพในหัวคุณ(Trust me.)</span>
+            <span class="title-line title-line--2">ออกมาเป็น <em>งานดีไซน์</em></span>
+          </h1>
+          <p class="hero-sub">
+            ออกแบบกราฟิก สร้างอัตลักษณ์ให้แบรนด์<br>
+            และดูแลทิศทางศิลป์อย่างพิถีพิถัน
+          </p>
+          <div class="hero-actions">
+            <a href="#about" class="btn-skate" id="exploreBtn">
+              <svg class="btn-skate-icon" width="22" height="22" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M6 20c6-7 30-7 36 0" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <rect x="4" y="18" width="40" height="6" rx="3" stroke="currentColor" stroke-width="3"/>
+                <circle cx="12" cy="32" r="5" stroke="currentColor" stroke-width="3"/>
+                <circle cx="36" cy="32" r="5" stroke="currentColor" stroke-width="3"/>
+                <circle cx="12" cy="32" r="1.4" fill="currentColor"/>
+                <circle cx="36" cy="32" r="1.4" fill="currentColor"/>
+              </svg>
+              <span>สำรวจผลงาน</span>
+            </a>
+            <button type="button" class="btn-skate btn-skate--alt" id="aboutFirstBtn">
+              <svg class="btn-skate-icon" width="22" height="22" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M9 6h30v34l-9-6-6 6-6-6-9 6V6z" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+                <path d="M17 17h14M17 25h9" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+              </svg>
+              <span>เกี่ยวกับเฟิร์ส</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+      <div class="container about-grid">
+
+        <div class="about-text">
+          <span class="section-label">ผลงาน</span>
+          <div class="ornament" aria-hidden="true">
+            <span class="ornament-line"></span>
+            <span class="ornament-mark">&#10086;</span>
+            <span class="ornament-line"></span>
+          </div>
+          <h2 class="about-heading">
+            <span class="about-heading-line">ออกแบบอย่าง</span>
+            <span class="about-heading-accent">มีเป้าหมาย</span>
+          </h2>
+          <p>ใส่ใจทุกดีเทล ตอบโจทย์ทุกความต้องการ เปลี่ยนความเรียบง่ายให้เป็นเอกลักษณ์ที่โดดเด่น</p>
+          <p>Paying attention to every detail, meeting every need, transforming simplicity into a distinctive identity.</p>
+        </div>
+
+        <div class="about-slideshow">
+          <div class="slide-frame">
+            <div class="slideshow" id="slideshow">
+              <div class="slideshow-track" id="slideshowTrack"></div>
+
+              <div class="slide-hud">
+                <span class="slide-counter">
+                  <span id="slideCurrentNum">01</span>
+                  <span class="slide-sep">&nbsp;/&nbsp;</span>
+                  <span id="slideTotalNum">04</span>
+                </span>
+                <p class="slide-title-hud" id="slideTitleHud"></p>
+              </div>
+
+              <div class="slide-progress-bar">
+                <div class="slide-progress-fill" id="slideProgressFill"></div>
+              </div>
+            </div>
+          </div>
+
+          <p class="gallery-empty" id="galleryEmpty" hidden>
+            ยังไม่มีรูปภาพในโฟลเดอร์ <code>slide/</code> — นำไฟล์รูปมาวางแล้วรีเฟรช
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner">
+        <span class="section-label">ติดต่อ</span>
+        <h2>จับมือลุย!<br /><em>มาร่วมงานกัน</em></h2>
+        <a href="showcase.html" class="btn-primary">ส่งไอเดียของคุณมาสิ</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="logo">RAW1ST</span>
+      <p>&copy; 2026 RAW1ST. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== LIGHTBOX (กดดูรูปผลงานเต็มจอ) ===== -->
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-frame">
+      <span class="lightbox-sticker">RAW1ST</span>
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="ปิด">&times;</button>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="รูปก่อนหน้า">&#10094;</button>
+        <img src="" alt="" id="lightboxImg" class="lightbox-img" draggable="false">
+        <button type="button" class="lightbox-arrow lightbox-next" id="lightboxNext" aria-label="รูปถัดไป">&#10095;</button>
+      </div>
+      <div class="lightbox-hud">
+        <span class="lightbox-counter" id="lightboxCounter">01/01</span>
+        <p class="lightbox-title" id="lightboxTitle"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PORTFOLIO GRID POPUP (กดปุ่ม "สำรวจผลงาน") ===== -->
+  <div class="port-modal" id="portModal" hidden>
+    <div class="port-modal-backdrop" id="portModalBackdrop"></div>
+    <div class="port-modal-frame">
+      <span class="lightbox-sticker port-modal-sticker">RAW1ST</span>
+      <button type="button" class="lightbox-close port-modal-close" id="portModalClose" aria-label="ปิด">&times;</button>
+
+      <div class="port-modal-head">
+        <h3 class="port-modal-title">สำรวจ<em>ผลงาน</em></h3>
+        <span class="port-modal-count" id="portModalCount">00 ชิ้น</span>
+      </div>
+      <div class="port-modal-checker" aria-hidden="true"></div>
+
+      <div class="port-modal-scroll">
+        <div class="port-modal-grid" id="portModalGrid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== COMIC MODAL (กดปุ่ม "เกี่ยวกับเฟิร์ส") ===== -->
+  <div class="comic-modal" id="comicModal" hidden>
+    <div class="comic-modal-backdrop" id="comicModalBackdrop"></div>
+    <div class="comic-modal-frame">
+      <span class="comic-modal-burst" aria-hidden="true">
+        <span class="comic-modal-burst-line1">เกี่ยวกับ</span>
+        <span class="comic-modal-burst-line2">เฟิร์ส!</span>
+      </span>
+      <button type="button" class="lightbox-close comic-modal-close" id="comicModalClose" aria-label="ปิด">&times;</button>
+
+      <div class="comic-modal-stage">
+        <div class="comic-modal-scroll" id="comicModalScroll">
+          <!-- หน้าคอมมิคถูกสร้างโดย gallery.js จาก COMIC_PAGES -->
+          <span class="comic-modal-hint" id="comicModalHint">เลื่อนลงอ่านต่อ &#9660;</span>
+        </div>
+        <div class="comic-modal-navcol">
+          <button type="button" class="comic-modal-arrow comic-modal-up" id="comicModalPrev" aria-label="หน้าก่อนหน้า">&#9650;</button>
+          <button type="button" class="comic-modal-arrow comic-modal-down" id="comicModalNext" aria-label="หน้าถัดไป">&#9660;</button>
+        </div>
+      </div>
+
+      <div class="comic-modal-hud">
+        <span class="comic-modal-counter"><span id="comicModalCurrent">01</span>&nbsp;/&nbsp;<span id="comicModalTotal">14</span></span>
+        <div class="comic-modal-dots" id="comicModalDots"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
