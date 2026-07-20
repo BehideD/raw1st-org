@@ -1644,9 +1644,11 @@ em {
   .about-grid { grid-template-columns: 1fr; gap: 2.8rem; }
   .about { padding: 5rem 0; }
   .contact { padding: 6rem 0; }
+  .logo { font-size: 1.7rem; }
+  .logo-icon { height: 2.1rem; }
   .nav-links { gap: 1rem; }
-  .nav-links a { font-size: 0.82rem; letter-spacing: 0.1em; }
-  .nav-icon { width: 1.6rem; height: 1.6rem; }
+  .nav-links a { font-size: 0.95rem; letter-spacing: 0.08em; }
+  .nav-icon { width: 1.9rem; height: 1.9rem; }
   .slide-counter { font-size: 1.5rem; }
   .slide-frame { padding: 10px; }
   .lightbox-frame { padding: 10px; gap: 8px; }
@@ -1716,10 +1718,12 @@ em {
   .comic-modal-stage { flex-direction: column; }
   .comic-modal-scroll { height: 50vh; max-height: 50vh; }
   .comic-modal-navcol { flex-direction: row; }
-  .nav-links { gap: 0.55rem; }
-  .nav-links a { font-size: 0.58rem; letter-spacing: 0.04em; }
-  .nav-icon { width: 1.15rem; height: 1.15rem; }
-  .nav-link-icon { gap: 0.35em; white-space: nowrap; }
+  .logo { font-size: 1.35rem; }
+  .logo-icon { height: 1.7rem; }
+  .nav-links { gap: 0.6rem; }
+  .nav-links a { font-size: 0.74rem; letter-spacing: 0.03em; }
+  .nav-icon { width: 1.5rem; height: 1.5rem; }
+  .nav-link-icon { gap: 0.3em; white-space: nowrap; }
 }
 
 /* ── Scroll reveal ────────────────────────────────── */
